@@ -1,0 +1,93 @@
+/* Ensure full screen coverage */
+.auth-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+    padding: 20px;
+}
+
+/* Slightly wider card for blog writing */
+.blog-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px; /* Increased width */
+}
+
+.blog-header {
+    text-align: left;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f0f4f8;
+    padding-bottom: 15px;
+}
+
+.blog-header h1 {
+    color: #1e3a8a;
+    font-size: 1.8rem;
+}
+
+.blog-header p {
+    color: #64748b;
+    font-size: 1rem;
+}
+
+.form-field {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-field label {
+    display: block;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+/* Styling both Input and Textarea */
+.form-field input, 
+.form-field textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 12px;
+    font-size: 1rem;
+    color: #000000; /* Black text for visibility */
+    background-color: #f9fafb;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.form-field textarea {
+    resize: vertical; /* Allows user to pull it down but not sideways */
+}
+
+.form-field input:focus, 
+.form-field textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
